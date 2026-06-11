@@ -1,0 +1,2951 @@
+[
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "marketplace",
+    "name": "openai/skills",
+    "slug": "openai-skills",
+    "description": "Skills Catalog for Codex",
+    "url": "https://github.com/openai/skills",
+    "installability": "direct"
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "aspnet-core",
+    "slug": "aspnet-core",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/aspnet-core"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "chatgpt-apps",
+    "slug": "chatgpt-apps",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/chatgpt-apps"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "cli-creator",
+    "slug": "cli-creator",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/cli-creator",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/cli-creator"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "cloudflare-deploy",
+    "slug": "cloudflare-deploy",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/cloudflare-deploy"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "define-goal",
+    "slug": "define-goal",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/define-goal",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/define-goal"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma",
+    "slug": "figma",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-code-connect-components",
+    "slug": "figma-code-connect-components",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-code-connect-components",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-code-connect-components"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-create-design-system-rules",
+    "slug": "figma-create-design-system-rules",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-create-design-system-rules",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-create-design-system-rules"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-create-new-file",
+    "slug": "figma-create-new-file",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-create-new-file",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-create-new-file"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-generate-design",
+    "slug": "figma-generate-design",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-design",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-generate-design"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-generate-library",
+    "slug": "figma-generate-library",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-library",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-generate-library"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-implement-design",
+    "slug": "figma-implement-design",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-implement-design"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "figma-use",
+    "slug": "figma-use",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-use",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-use"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "gh-address-comments",
+    "slug": "gh-address-comments",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/gh-address-comments"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "gh-fix-ci",
+    "slug": "gh-fix-ci",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/gh-fix-ci"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "hatch-pet",
+    "slug": "hatch-pet",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/hatch-pet"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "jupyter-notebook",
+    "slug": "jupyter-notebook",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/jupyter-notebook"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "linear",
+    "slug": "linear",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/linear",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/linear"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "migrate-to-codex",
+    "slug": "migrate-to-codex",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/migrate-to-codex"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "netlify-deploy",
+    "slug": "netlify-deploy",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/netlify-deploy"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "notion-knowledge-capture",
+    "slug": "notion-knowledge-capture",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-knowledge-capture"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "notion-meeting-intelligence",
+    "slug": "notion-meeting-intelligence",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-meeting-intelligence"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "notion-research-documentation",
+    "slug": "notion-research-documentation",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-research-documentation"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "notion-spec-to-implementation",
+    "slug": "notion-spec-to-implementation",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-spec-to-implementation"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "openai-docs",
+    "slug": "openai-docs",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/openai-docs",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/openai-docs"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "pdf",
+    "slug": "pdf",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/pdf",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/pdf"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "playwright",
+    "slug": "playwright",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/playwright"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "playwright-interactive",
+    "slug": "playwright-interactive",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/playwright-interactive"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "render-deploy",
+    "slug": "render-deploy",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/render-deploy",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/render-deploy"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "screenshot",
+    "slug": "screenshot",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/screenshot"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "security-best-practices",
+    "slug": "security-best-practices",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/security-best-practices"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "security-ownership-map",
+    "slug": "security-ownership-map",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/security-ownership-map",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/security-ownership-map"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "security-threat-model",
+    "slug": "security-threat-model",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/security-threat-model"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "sentry",
+    "slug": "sentry",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/sentry",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/sentry"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "speech",
+    "slug": "speech",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/speech",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/speech"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "transcribe",
+    "slug": "transcribe",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/transcribe",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/transcribe"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "vercel-deploy",
+    "slug": "vercel-deploy",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/vercel-deploy"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "winui-app",
+    "slug": "winui-app",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/winui-app",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/winui-app"
+    }
+  },
+  {
+    "source": "openai/skills",
+    "source_type": "marketplace",
+    "item_type": "skill",
+    "name": "yeet",
+    "slug": "yeet",
+    "description": "Official curated skill from openai/skills.",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/yeet",
+    "installability": "direct",
+    "aliases": [],
+    "install_hint": {
+      "mode": "skill-installer",
+      "repo": "openai/skills",
+      "path": "skills/.curated/yeet"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-agent-mcp-builder",
+    "slug": "antigravity-bundle-aas-agent-mcp-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-agent-mcp-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-agent-mcp-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-agent-mcp-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-automation-builder",
+    "slug": "antigravity-bundle-aas-automation-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-automation-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-automation-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-automation-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-data-analytics",
+    "slug": "antigravity-bundle-aas-data-analytics",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-data-analytics",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-data-analytics",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-data-analytics"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-devops-cloud",
+    "slug": "antigravity-bundle-aas-devops-cloud",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-devops-cloud",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-devops-cloud",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-devops-cloud"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-documents-presentations",
+    "slug": "antigravity-bundle-aas-documents-presentations",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-documents-presentations",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-documents-presentations",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-documents-presentations"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-marketing-seo-growth",
+    "slug": "antigravity-bundle-aas-marketing-seo-growth",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-marketing-seo-growth",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-marketing-seo-growth",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-marketing-seo-growth"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-mobile-app-builder",
+    "slug": "antigravity-bundle-aas-mobile-app-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-mobile-app-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-mobile-app-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-mobile-app-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-observability-ir",
+    "slug": "antigravity-bundle-aas-observability-ir",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-observability-ir",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-observability-ir",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-observability-ir"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-oss-maintainer",
+    "slug": "antigravity-bundle-aas-oss-maintainer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-oss-maintainer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-oss-maintainer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-oss-maintainer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-product-design-studio",
+    "slug": "antigravity-bundle-aas-product-design-studio",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-product-design-studio",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-product-design-studio",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-product-design-studio"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-python-api-builder",
+    "slug": "antigravity-bundle-aas-python-api-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-python-api-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-python-api-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-python-api-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-qa-test-automation",
+    "slug": "antigravity-bundle-aas-qa-test-automation",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-qa-test-automation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-qa-test-automation",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-qa-test-automation"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-secure-app-builder",
+    "slug": "antigravity-bundle-aas-secure-app-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-secure-app-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-secure-app-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-secure-app-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-security-engineer",
+    "slug": "antigravity-bundle-aas-security-engineer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-security-engineer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-security-engineer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-security-engineer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-aas-web-app-builder",
+    "slug": "antigravity-bundle-aas-web-app-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-aas-web-app-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-aas-web-app-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-aas-web-app-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-agent-architect",
+    "slug": "antigravity-bundle-agent-architect",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-agent-architect",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-agent-architect",
+      "dest_subdir": "market-antigravity-antigravity-bundle-agent-architect"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-apple-platform-design",
+    "slug": "antigravity-bundle-apple-platform-design",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-apple-platform-design",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-apple-platform-design",
+      "dest_subdir": "market-antigravity-antigravity-bundle-apple-platform-design"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-architecture-design",
+    "slug": "antigravity-bundle-architecture-design",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-architecture-design",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-architecture-design",
+      "dest_subdir": "market-antigravity-antigravity-bundle-architecture-design"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-automation-builder",
+    "slug": "antigravity-bundle-automation-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-automation-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-automation-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-automation-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-azure-ai-cloud",
+    "slug": "antigravity-bundle-azure-ai-cloud",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-azure-ai-cloud",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-azure-ai-cloud",
+      "dest_subdir": "market-antigravity-antigravity-bundle-azure-ai-cloud"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-business-analyst",
+    "slug": "antigravity-bundle-business-analyst",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-business-analyst",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-business-analyst",
+      "dest_subdir": "market-antigravity-antigravity-bundle-business-analyst"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-commerce-payments",
+    "slug": "antigravity-bundle-commerce-payments",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-commerce-payments",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-commerce-payments",
+      "dest_subdir": "market-antigravity-antigravity-bundle-commerce-payments"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-creative-director",
+    "slug": "antigravity-bundle-creative-director",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-creative-director",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-creative-director",
+      "dest_subdir": "market-antigravity-antigravity-bundle-creative-director"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-data-analytics",
+    "slug": "antigravity-bundle-data-analytics",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-data-analytics",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-data-analytics",
+      "dest_subdir": "market-antigravity-antigravity-bundle-data-analytics"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-data-engineering",
+    "slug": "antigravity-bundle-data-engineering",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-data-engineering",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-data-engineering",
+      "dest_subdir": "market-antigravity-antigravity-bundle-data-engineering"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-ddd-evented-architecture",
+    "slug": "antigravity-bundle-ddd-evented-architecture",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-ddd-evented-architecture",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-ddd-evented-architecture",
+      "dest_subdir": "market-antigravity-antigravity-bundle-ddd-evented-architecture"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-devops-cloud",
+    "slug": "antigravity-bundle-devops-cloud",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-devops-cloud",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-devops-cloud",
+      "dest_subdir": "market-antigravity-antigravity-bundle-devops-cloud"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-documents-presentations",
+    "slug": "antigravity-bundle-documents-presentations",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-documents-presentations",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-documents-presentations",
+      "dest_subdir": "market-antigravity-antigravity-bundle-documents-presentations"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-essentials",
+    "slug": "antigravity-bundle-essentials",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-essentials",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-essentials",
+      "dest_subdir": "market-antigravity-antigravity-bundle-essentials"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-expo-react-native",
+    "slug": "antigravity-bundle-expo-react-native",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-expo-react-native",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-expo-react-native",
+      "dest_subdir": "market-antigravity-antigravity-bundle-expo-react-native"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-full-stack-developer",
+    "slug": "antigravity-bundle-full-stack-developer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-full-stack-developer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-full-stack-developer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-full-stack-developer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-indie-game-dev",
+    "slug": "antigravity-bundle-indie-game-dev",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-indie-game-dev",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-indie-game-dev",
+      "dest_subdir": "market-antigravity-antigravity-bundle-indie-game-dev"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-integration-apis",
+    "slug": "antigravity-bundle-integration-apis",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-integration-apis",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-integration-apis",
+      "dest_subdir": "market-antigravity-antigravity-bundle-integration-apis"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-llm-application-developer",
+    "slug": "antigravity-bundle-llm-application-developer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-llm-application-developer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-llm-application-developer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-llm-application-developer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-makepad-builder",
+    "slug": "antigravity-bundle-makepad-builder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-makepad-builder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-makepad-builder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-makepad-builder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-marketing-growth",
+    "slug": "antigravity-bundle-marketing-growth",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-marketing-growth",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-marketing-growth",
+      "dest_subdir": "market-antigravity-antigravity-bundle-marketing-growth"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-mobile-developer",
+    "slug": "antigravity-bundle-mobile-developer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-mobile-developer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-mobile-developer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-mobile-developer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-observability-monitoring",
+    "slug": "antigravity-bundle-observability-monitoring",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-observability-monitoring",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-observability-monitoring",
+      "dest_subdir": "market-antigravity-antigravity-bundle-observability-monitoring"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-odoo-erp",
+    "slug": "antigravity-bundle-odoo-erp",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-odoo-erp",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-odoo-erp",
+      "dest_subdir": "market-antigravity-antigravity-bundle-odoo-erp"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-oss-maintainer",
+    "slug": "antigravity-bundle-oss-maintainer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-oss-maintainer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-oss-maintainer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-oss-maintainer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-python-pro",
+    "slug": "antigravity-bundle-python-pro",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-python-pro",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-python-pro",
+      "dest_subdir": "market-antigravity-antigravity-bundle-python-pro"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-qa-testing",
+    "slug": "antigravity-bundle-qa-testing",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-qa-testing",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-qa-testing",
+      "dest_subdir": "market-antigravity-antigravity-bundle-qa-testing"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-revops-crm-automation",
+    "slug": "antigravity-bundle-revops-crm-automation",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-revops-crm-automation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-revops-crm-automation",
+      "dest_subdir": "market-antigravity-antigravity-bundle-revops-crm-automation"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-security-developer",
+    "slug": "antigravity-bundle-security-developer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-security-developer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-security-developer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-security-developer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-security-engineer",
+    "slug": "antigravity-bundle-security-engineer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-security-engineer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-security-engineer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-security-engineer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-seo-specialist",
+    "slug": "antigravity-bundle-seo-specialist",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-seo-specialist",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-seo-specialist",
+      "dest_subdir": "market-antigravity-antigravity-bundle-seo-specialist"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-startup-founder",
+    "slug": "antigravity-bundle-startup-founder",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-startup-founder",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-startup-founder",
+      "dest_subdir": "market-antigravity-antigravity-bundle-startup-founder"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-systems-programming",
+    "slug": "antigravity-bundle-systems-programming",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-systems-programming",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-systems-programming",
+      "dest_subdir": "market-antigravity-antigravity-bundle-systems-programming"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-typescript-javascript",
+    "slug": "antigravity-bundle-typescript-javascript",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-typescript-javascript",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-typescript-javascript",
+      "dest_subdir": "market-antigravity-antigravity-bundle-typescript-javascript"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-web-designer",
+    "slug": "antigravity-bundle-web-designer",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-web-designer",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-web-designer",
+      "dest_subdir": "market-antigravity-antigravity-bundle-web-designer"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "bundle",
+    "name": "antigravity-bundle-web-wizard",
+    "slug": "antigravity-bundle-web-wizard",
+    "description": "Bundle from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-bundle-web-wizard",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-bundle-web-wizard",
+      "dest_subdir": "market-antigravity-antigravity-bundle-web-wizard"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "marketplace",
+    "name": "sickn33/antigravity-awesome-skills",
+    "slug": "antigravity-awesome-skills",
+    "description": "Installable GitHub library of 1,500+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and more. Includes specialized plugins, installer CLI, bundles, workflows, and official/community skill collections.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills",
+    "installability": "reference"
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "antigravity-awesome-skills",
+    "slug": "antigravity-awesome-skills",
+    "description": "Plugin from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-awesome-skills",
+    "installability": "reference",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-awesome-skills",
+      "dest_subdir": "market-antigravity-antigravity-awesome-skills"
+    }
+  },
+  {
+    "source": "sickn33/antigravity-awesome-skills",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "antigravity-awesome-skills-claude",
+    "slug": "antigravity-awesome-skills-claude",
+    "description": "Plugin from sickn33/antigravity-awesome-skills.",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/plugins/antigravity-awesome-skills-claude",
+    "installability": "reference",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "path": "plugins/antigravity-awesome-skills-claude",
+      "dest_subdir": "market-antigravity-antigravity-awesome-skills-claude"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "marketplace",
+    "name": "wshobson/agents",
+    "slug": "wshobson-agents",
+    "description": "Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, and Gemini CLI",
+    "url": "https://github.com/wshobson/agents",
+    "installability": "selective"
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "accessibility-compliance",
+    "slug": "accessibility-compliance",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/accessibility-compliance",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/accessibility-compliance",
+      "dest_subdir": "market-wshobson-accessibility-compliance"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "agent-orchestration",
+    "slug": "agent-orchestration",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/agent-orchestration",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/agent-orchestration",
+      "dest_subdir": "market-wshobson-agent-orchestration"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "agent-teams",
+    "slug": "agent-teams",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/agent-teams",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/agent-teams",
+      "dest_subdir": "market-wshobson-agent-teams"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "api-scaffolding",
+    "slug": "api-scaffolding",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/api-scaffolding",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/api-scaffolding",
+      "dest_subdir": "market-wshobson-api-scaffolding"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "api-testing-observability",
+    "slug": "api-testing-observability",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/api-testing-observability",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/api-testing-observability",
+      "dest_subdir": "market-wshobson-api-testing-observability"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "application-performance",
+    "slug": "application-performance",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/application-performance",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/application-performance",
+      "dest_subdir": "market-wshobson-application-performance"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "arm-cortex-microcontrollers",
+    "slug": "arm-cortex-microcontrollers",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/arm-cortex-microcontrollers",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/arm-cortex-microcontrollers",
+      "dest_subdir": "market-wshobson-arm-cortex-microcontrollers"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "backend-api-security",
+    "slug": "backend-api-security",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/backend-api-security",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/backend-api-security",
+      "dest_subdir": "market-wshobson-backend-api-security"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "backend-development",
+    "slug": "backend-development",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/backend-development",
+      "dest_subdir": "market-wshobson-backend-development"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "block-no-verify",
+    "slug": "block-no-verify",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/block-no-verify",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/block-no-verify",
+      "dest_subdir": "market-wshobson-block-no-verify"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "blockchain-web3",
+    "slug": "blockchain-web3",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/blockchain-web3",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/blockchain-web3",
+      "dest_subdir": "market-wshobson-blockchain-web3"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "brand-landingpage",
+    "slug": "brand-landingpage",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/brand-landingpage",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/brand-landingpage",
+      "dest_subdir": "market-wshobson-brand-landingpage"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "business-analytics",
+    "slug": "business-analytics",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/business-analytics",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/business-analytics",
+      "dest_subdir": "market-wshobson-business-analytics"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "c4-architecture",
+    "slug": "c4-architecture",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/c4-architecture",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/c4-architecture",
+      "dest_subdir": "market-wshobson-c4-architecture"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "cicd-automation",
+    "slug": "cicd-automation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/cicd-automation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/cicd-automation",
+      "dest_subdir": "market-wshobson-cicd-automation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "cloud-infrastructure",
+    "slug": "cloud-infrastructure",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/cloud-infrastructure",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/cloud-infrastructure",
+      "dest_subdir": "market-wshobson-cloud-infrastructure"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "code-documentation",
+    "slug": "code-documentation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/code-documentation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/code-documentation",
+      "dest_subdir": "market-wshobson-code-documentation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "code-refactoring",
+    "slug": "code-refactoring",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/code-refactoring",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/code-refactoring",
+      "dest_subdir": "market-wshobson-code-refactoring"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "codebase-cleanup",
+    "slug": "codebase-cleanup",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/codebase-cleanup",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/codebase-cleanup",
+      "dest_subdir": "market-wshobson-codebase-cleanup"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "comprehensive-review",
+    "slug": "comprehensive-review",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/comprehensive-review",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/comprehensive-review",
+      "dest_subdir": "market-wshobson-comprehensive-review"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "conductor",
+    "slug": "conductor",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/conductor",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/conductor",
+      "dest_subdir": "market-wshobson-conductor"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "content-marketing",
+    "slug": "content-marketing",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/content-marketing",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/content-marketing",
+      "dest_subdir": "market-wshobson-content-marketing"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "context-management",
+    "slug": "context-management",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/context-management",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/context-management",
+      "dest_subdir": "market-wshobson-context-management"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "customer-sales-automation",
+    "slug": "customer-sales-automation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/customer-sales-automation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/customer-sales-automation",
+      "dest_subdir": "market-wshobson-customer-sales-automation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "data-engineering",
+    "slug": "data-engineering",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/data-engineering",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/data-engineering",
+      "dest_subdir": "market-wshobson-data-engineering"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "data-validation-suite",
+    "slug": "data-validation-suite",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/data-validation-suite",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/data-validation-suite",
+      "dest_subdir": "market-wshobson-data-validation-suite"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "database-cloud-optimization",
+    "slug": "database-cloud-optimization",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/database-cloud-optimization",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/database-cloud-optimization",
+      "dest_subdir": "market-wshobson-database-cloud-optimization"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "database-design",
+    "slug": "database-design",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/database-design",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/database-design",
+      "dest_subdir": "market-wshobson-database-design"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "database-migrations",
+    "slug": "database-migrations",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/database-migrations",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/database-migrations",
+      "dest_subdir": "market-wshobson-database-migrations"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "debugging-toolkit",
+    "slug": "debugging-toolkit",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/debugging-toolkit",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/debugging-toolkit",
+      "dest_subdir": "market-wshobson-debugging-toolkit"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "dependency-management",
+    "slug": "dependency-management",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/dependency-management",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/dependency-management",
+      "dest_subdir": "market-wshobson-dependency-management"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "deployment-strategies",
+    "slug": "deployment-strategies",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/deployment-strategies",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/deployment-strategies",
+      "dest_subdir": "market-wshobson-deployment-strategies"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "deployment-validation",
+    "slug": "deployment-validation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/deployment-validation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/deployment-validation",
+      "dest_subdir": "market-wshobson-deployment-validation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "developer-essentials",
+    "slug": "developer-essentials",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/developer-essentials",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/developer-essentials",
+      "dest_subdir": "market-wshobson-developer-essentials"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "distributed-debugging",
+    "slug": "distributed-debugging",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/distributed-debugging",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/distributed-debugging",
+      "dest_subdir": "market-wshobson-distributed-debugging"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "documentation-generation",
+    "slug": "documentation-generation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/documentation-generation",
+      "dest_subdir": "market-wshobson-documentation-generation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "documentation-standards",
+    "slug": "documentation-standards",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/documentation-standards",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/documentation-standards",
+      "dest_subdir": "market-wshobson-documentation-standards"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "dotnet-contribution",
+    "slug": "dotnet-contribution",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/dotnet-contribution",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/dotnet-contribution",
+      "dest_subdir": "market-wshobson-dotnet-contribution"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "error-debugging",
+    "slug": "error-debugging",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/error-debugging",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/error-debugging",
+      "dest_subdir": "market-wshobson-error-debugging"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "error-diagnostics",
+    "slug": "error-diagnostics",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/error-diagnostics",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/error-diagnostics",
+      "dest_subdir": "market-wshobson-error-diagnostics"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "framework-migration",
+    "slug": "framework-migration",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/framework-migration",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/framework-migration",
+      "dest_subdir": "market-wshobson-framework-migration"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "frontend-mobile-development",
+    "slug": "frontend-mobile-development",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/frontend-mobile-development",
+      "dest_subdir": "market-wshobson-frontend-mobile-development"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "frontend-mobile-security",
+    "slug": "frontend-mobile-security",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-security",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/frontend-mobile-security",
+      "dest_subdir": "market-wshobson-frontend-mobile-security"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "full-stack-orchestration",
+    "slug": "full-stack-orchestration",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/full-stack-orchestration",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/full-stack-orchestration",
+      "dest_subdir": "market-wshobson-full-stack-orchestration"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "functional-programming",
+    "slug": "functional-programming",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/functional-programming",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/functional-programming",
+      "dest_subdir": "market-wshobson-functional-programming"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "game-development",
+    "slug": "game-development",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/game-development",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/game-development",
+      "dest_subdir": "market-wshobson-game-development"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "git-pr-workflows",
+    "slug": "git-pr-workflows",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/git-pr-workflows",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/git-pr-workflows",
+      "dest_subdir": "market-wshobson-git-pr-workflows"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "hr-legal-compliance",
+    "slug": "hr-legal-compliance",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/hr-legal-compliance",
+      "dest_subdir": "market-wshobson-hr-legal-compliance"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "incident-response",
+    "slug": "incident-response",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/incident-response",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/incident-response",
+      "dest_subdir": "market-wshobson-incident-response"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "javascript-typescript",
+    "slug": "javascript-typescript",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/javascript-typescript",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/javascript-typescript",
+      "dest_subdir": "market-wshobson-javascript-typescript"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "julia-development",
+    "slug": "julia-development",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/julia-development",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/julia-development",
+      "dest_subdir": "market-wshobson-julia-development"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "jvm-languages",
+    "slug": "jvm-languages",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/jvm-languages",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/jvm-languages",
+      "dest_subdir": "market-wshobson-jvm-languages"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "kubernetes-operations",
+    "slug": "kubernetes-operations",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/kubernetes-operations",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/kubernetes-operations",
+      "dest_subdir": "market-wshobson-kubernetes-operations"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "llm-application-dev",
+    "slug": "llm-application-dev",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/llm-application-dev",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/llm-application-dev",
+      "dest_subdir": "market-wshobson-llm-application-dev"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "machine-learning-ops",
+    "slug": "machine-learning-ops",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/machine-learning-ops",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/machine-learning-ops",
+      "dest_subdir": "market-wshobson-machine-learning-ops"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "meigen-ai-design",
+    "slug": "meigen-ai-design",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/meigen-ai-design",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/meigen-ai-design",
+      "dest_subdir": "market-wshobson-meigen-ai-design"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "multi-platform-apps",
+    "slug": "multi-platform-apps",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/multi-platform-apps",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/multi-platform-apps",
+      "dest_subdir": "market-wshobson-multi-platform-apps"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "observability-monitoring",
+    "slug": "observability-monitoring",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/observability-monitoring",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/observability-monitoring",
+      "dest_subdir": "market-wshobson-observability-monitoring"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "payment-processing",
+    "slug": "payment-processing",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/payment-processing",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/payment-processing",
+      "dest_subdir": "market-wshobson-payment-processing"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "performance-testing-review",
+    "slug": "performance-testing-review",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/performance-testing-review",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/performance-testing-review",
+      "dest_subdir": "market-wshobson-performance-testing-review"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "plugin-eval",
+    "slug": "plugin-eval",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/plugin-eval",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/plugin-eval",
+      "dest_subdir": "market-wshobson-plugin-eval"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "protect-mcp",
+    "slug": "protect-mcp",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/protect-mcp",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/protect-mcp",
+      "dest_subdir": "market-wshobson-protect-mcp"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "python-development",
+    "slug": "python-development",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/python-development",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/python-development",
+      "dest_subdir": "market-wshobson-python-development"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "quantitative-trading",
+    "slug": "quantitative-trading",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/quantitative-trading",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/quantitative-trading",
+      "dest_subdir": "market-wshobson-quantitative-trading"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "reverse-engineering",
+    "slug": "reverse-engineering",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/reverse-engineering",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/reverse-engineering",
+      "dest_subdir": "market-wshobson-reverse-engineering"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "review-agent-governance",
+    "slug": "review-agent-governance",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/review-agent-governance",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/review-agent-governance",
+      "dest_subdir": "market-wshobson-review-agent-governance"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "security-compliance",
+    "slug": "security-compliance",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/security-compliance",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/security-compliance",
+      "dest_subdir": "market-wshobson-security-compliance"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "security-scanning",
+    "slug": "security-scanning",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/security-scanning",
+      "dest_subdir": "market-wshobson-security-scanning"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "seo-analysis-monitoring",
+    "slug": "seo-analysis-monitoring",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/seo-analysis-monitoring",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/seo-analysis-monitoring",
+      "dest_subdir": "market-wshobson-seo-analysis-monitoring"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "seo-content-creation",
+    "slug": "seo-content-creation",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/seo-content-creation",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/seo-content-creation",
+      "dest_subdir": "market-wshobson-seo-content-creation"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "seo-technical-optimization",
+    "slug": "seo-technical-optimization",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/seo-technical-optimization",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/seo-technical-optimization",
+      "dest_subdir": "market-wshobson-seo-technical-optimization"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "shell-scripting",
+    "slug": "shell-scripting",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/shell-scripting",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/shell-scripting",
+      "dest_subdir": "market-wshobson-shell-scripting"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "ship-mate",
+    "slug": "ship-mate",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/ship-mate",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/ship-mate",
+      "dest_subdir": "market-wshobson-ship-mate"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "signed-audit-trails",
+    "slug": "signed-audit-trails",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/signed-audit-trails",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/signed-audit-trails",
+      "dest_subdir": "market-wshobson-signed-audit-trails"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "social-publishing",
+    "slug": "social-publishing",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/social-publishing",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/social-publishing",
+      "dest_subdir": "market-wshobson-social-publishing"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "startup-business-analyst",
+    "slug": "startup-business-analyst",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/startup-business-analyst",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/startup-business-analyst",
+      "dest_subdir": "market-wshobson-startup-business-analyst"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "systems-programming",
+    "slug": "systems-programming",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/systems-programming",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/systems-programming",
+      "dest_subdir": "market-wshobson-systems-programming"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "tdd-workflows",
+    "slug": "tdd-workflows",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/tdd-workflows",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/tdd-workflows",
+      "dest_subdir": "market-wshobson-tdd-workflows"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "team-collaboration",
+    "slug": "team-collaboration",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/team-collaboration",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/team-collaboration",
+      "dest_subdir": "market-wshobson-team-collaboration"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "ui-design",
+    "slug": "ui-design",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/ui-design",
+      "dest_subdir": "market-wshobson-ui-design"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "unit-testing",
+    "slug": "unit-testing",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/unit-testing",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/unit-testing",
+      "dest_subdir": "market-wshobson-unit-testing"
+    }
+  },
+  {
+    "source": "wshobson/agents",
+    "source_type": "marketplace",
+    "item_type": "plugin",
+    "name": "web-scripting",
+    "slug": "web-scripting",
+    "description": "Plugin bundle from wshobson/agents.",
+    "url": "https://github.com/wshobson/agents/tree/main/plugins/web-scripting",
+    "installability": "selective",
+    "aliases": [],
+    "install_hint": {
+      "mode": "repo-folder-copy",
+      "repo": "wshobson/agents",
+      "path": "plugins/web-scripting",
+      "dest_subdir": "market-wshobson-web-scripting"
+    }
+  }
+]
