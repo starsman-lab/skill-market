@@ -1,21 +1,13 @@
-import json
-import os
-import sys
 import argparse
+import os
 from typing import List
 
-
-def load_catalog():
-    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    path = os.path.join(base, "assets", "catalog.json")
-    with open(path, "r", encoding="utf-8") as f:
-        return json.load(f)
+from catalog_common import load_catalog
 
 
 ALIASES = {
     "论文": "paper reader academic research pdf citation reviewer nature",
-    "读论文": "paper reader academic research pdf",
-    "文献": "paper academic research citation pdf",
+    "文献": "paper reader academic research pdf citation",
     "审稿": "review reviewer comments critique comprehensive-review",
     "调试": "debug debugging error diagnostics toolkit",
     "前端": "frontend ui browser playwright screenshot design",
@@ -23,8 +15,9 @@ ALIASES = {
     "数据库": "database schema design migrations",
     "安全": "security threat model best practices",
     "部署": "deploy deployment cicd cloud infrastructure",
-    "演示文稿": "ppt presentation slides documents",
-    "ppt": "ppt presentation slides paper2ppt",
+    "演示": "ppt presentation slides documents",
+    "汇报": "ppt presentation slides documents",
+    "PPT": "ppt presentation slides paper2ppt",
 }
 
 
@@ -32,7 +25,7 @@ def expand_query(query: str) -> str:
     parts: List[str] = [query]
     lower = query.lower()
     for key, value in ALIASES.items():
-        if key in query or key in lower:
+        if key in query or key.lower() in lower:
             parts.append(value)
     return " ".join(parts)
 
@@ -44,6 +37,7 @@ def score(item, query):
         item.get("description", ""),
         item.get("source", ""),
         item.get("item_type", ""),
+        " ".join(item.get("aliases", [])),
     ]
     text = " ".join(haystacks).lower()
     terms = [t for t in query.lower().split() if t]
@@ -55,9 +49,9 @@ def score(item, query):
             total += 5
         elif term in item.get("slug", "").lower():
             total += 4
-        elif term in item.get("description", "").lower():
-            total += 2
         elif term in text:
+            total += 2
+        elif term in item.get("description", "").lower():
             total += 1
     return total
 
@@ -83,16 +77,42 @@ def matches_filters(item, args):
     return True
 
 
+def write_markdown(path, query, args, selected):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("# Skill Market Search\n\n")
+        f.write(f"- query: `{query}`\n")
+        if args.source:
+            f.write(f"- source: `{args.source}`\n")
+        if args.item_type:
+            f.write(f"- type: `{args.item_type}`\n")
+        if args.installability:
+            f.write(f"- installability: `{args.installability}`\n")
+        f.write(f"- result_count: `{len(selected)}`\n")
+        f.write("\n")
+        for idx, (_, item) in enumerate(selected, start=1):
+            f.write(f"## {idx}. {item['name']}\n\n")
+            f.write(f"- slug: `{item['slug']}`\n")
+            f.write(f"- source: `{item['source']}`\n")
+            f.write(f"- type: `{item['item_type']}`\n")
+            f.write(f"- installability: `{item['installability']}`\n")
+            f.write(f"- description: {item['description']}\n")
+            f.write(f"- url: {item['url']}\n")
+            if item.get("aliases"):
+                f.write(f"- aliases: {', '.join(item['aliases'])}\n")
+            f.write("\n")
+
+
 def main():
     args = parse_args()
     query = " ".join(args.query).strip()
     if not query:
         print("Usage: python search_catalog.py <query> [--source ...] [--type ...] [--installability ...] [--limit N]")
         raise SystemExit(1)
-    expanded_query = expand_query(query)
 
+    expanded_query = expand_query(query)
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     rows = []
-    for item in load_catalog():
+    for item in load_catalog(base):
         if not matches_filters(item, args):
             continue
         item_score = score(item, expanded_query)
@@ -108,24 +128,7 @@ def main():
     selected = rows[: args.limit]
 
     if args.markdown:
-        with open(args.markdown, "w", encoding="utf-8") as f:
-            f.write(f"# Skill Market Search\n\n")
-            f.write(f"- query: `{query}`\n")
-            if args.source:
-                f.write(f"- source: `{args.source}`\n")
-            if args.item_type:
-                f.write(f"- type: `{args.item_type}`\n")
-            if args.installability:
-                f.write(f"- installability: `{args.installability}`\n")
-            f.write("\n")
-            for idx, (_, item) in enumerate(selected, start=1):
-                f.write(f"## {idx}. {item['name']}\n\n")
-                f.write(f"- slug: `{item['slug']}`\n")
-                f.write(f"- source: `{item['source']}`\n")
-                f.write(f"- type: `{item['item_type']}`\n")
-                f.write(f"- installability: `{item['installability']}`\n")
-                f.write(f"- description: {item['description']}\n")
-                f.write(f"- url: {item['url']}\n\n")
+        write_markdown(args.markdown, query, args, selected)
         print(f"Markdown exported: {args.markdown}")
         return
 
@@ -135,6 +138,8 @@ def main():
         print(f"   source: {item['source']}")
         print(f"   desc: {item['description']}")
         print(f"   url: {item['url']}")
+        if item.get("aliases"):
+            print(f"   aliases: {', '.join(item['aliases'])}")
 
 
 if __name__ == "__main__":
